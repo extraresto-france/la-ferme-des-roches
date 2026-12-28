@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#263a31">
+  <meta name="description" content="La Ferme des Roches, maison de charme à Anould dans les Vosges. Un séjour au calme dans une ancienne ferme rénovée, jusqu'à 9 personnes.">
+  <title>La Ferme des Roches | Maison de charme dans les Vosges</title>
+  <style>
+    :root{--forest:#293d32;--forest2:#405746;--cream:#f6f2e9;--paper:#fffdf8;--sand:#ded2bd;--clay:#ad7457;--ink:#292b26;--muted:#77776d}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+    a{color:inherit} .sans{font-family:Arial,Helvetica,sans-serif}
+    .topline{height:5px;background:var(--clay)}
+    header{position:absolute;z-index:5;top:5px;left:0;right:0;color:#fff;padding:22px 6%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff45}
+    .brand{font-size:19px;letter-spacing:2px;text-transform:uppercase;line-height:1.2}.brand small{display:block;font:10px Arial,sans-serif;letter-spacing:3px;margin-top:7px}
+    nav{display:flex;gap:27px;font:12px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase}nav a{text-decoration:none}nav a:hover{color:#e6c6a9}
+    .hero{min-height:690px;height:90vh;max-height:850px;position:relative;display:grid;place-items:center;text-align:center;color:#fff;background:linear-gradient(90deg,#17261f9c,#17261f55),linear-gradient(0deg,#17261f88,transparent 58%),url('images/maison-exterieur.jpg') center/cover no-repeat,#596b5b}
+    .hero-inner{padding:130px 22px 65px;max-width:900px}.eyebrow{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#eadac7}
+    h1{font-size:clamp(43px,7vw,82px);font-weight:400;line-height:1.05;margin:20px 0}.hero p{font-size:clamp(17px,2vw,21px);font-style:italic;max-width:610px;margin:0 auto 34px;color:#f5eee4}
+    .btn{display:inline-block;padding:14px 25px;border:1px solid #e8d8c6;text-decoration:none;font:11px Arial,sans-serif;text-transform:uppercase;letter-spacing:1.7px;transition:.2s}.btn:hover{background:#fff;color:var(--forest)}
+    .facts{background:var(--paper);display:flex;justify-content:center;gap:0;flex-wrap:wrap;padding:25px 10px;border-bottom:1px solid #e8e0d4}.fact{min-width:145px;text-align:center;padding:5px 25px;border-right:1px solid var(--sand)}.fact:last-child{border:0}.fact strong{display:block;font-size:26px;font-weight:400;color:var(--forest)}.fact span{font:10px Arial,sans-serif;text-transform:uppercase;letter-spacing:1.6px;color:var(--muted)}
+    section{padding:95px 7%}.intro{max-width:990px;margin:auto;text-align:center}.kicker{font:10px Arial,sans-serif;text-transform:uppercase;letter-spacing:3px;color:var(--clay)}h2{font-size:clamp(33px,4vw,48px);font-weight:400;line-height:1.15;color:var(--forest);margin:14px 0 25px}.intro p{font-size:18px;color:#5e6057;max-width:770px;margin:0 auto}
+    .feature{display:grid;grid-template-columns:1fr 1fr;min-height:450px;background:var(--forest);color:#f8f2e8}.feature-photo{background:linear-gradient(135deg,#596b5b,#a99b80);min-height:380px;display:grid;place-items:center;color:#f8f2e8;text-align:center;padding:30px}.photo-note{font:11px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;opacity:.8}.feature-copy{padding:65px clamp(30px,7vw,95px);align-self:center}.feature-copy h2{color:#fff}.feature-copy p{color:#e5e2d8}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:45px}.tile{background:var(--paper);padding:30px 28px;border:1px solid #e8e0d4}.tile .num{font-size:28px;color:var(--clay)}.tile h3{font-size:22px;font-weight:400;color:var(--forest);margin:10px 0}.tile p{font:14px/1.7 Arial,sans-serif;color:var(--muted);margin:0}
+    .amenities{background:#eae4d8}.amenities .grid{grid-template-columns:repeat(4,1fr)}.amenities .tile{background:transparent;border:0;border-top:1px solid #cfc3b0;padding:23px 10px}.amenities h3{font-size:18px}
+    .around{max-width:1000px;margin:auto;text-align:center}.places{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:36px}.place{padding:22px;border-top:1px solid var(--sand);border-bottom:1px solid var(--sand)}.place strong{display:block;color:var(--forest);font-size:20px;font-weight:400}.place span{font:11px Arial,sans-serif;color:var(--muted);letter-spacing:1px}
+    .booking{background:var(--forest);color:#fff;text-align:center}.booking h2{color:#fff}.booking p{max-width:650px;margin:0 auto 28px;color:#e5e2d8}.booking .btn{margin:5px 7px}.booking .secondary{border-color:#9caf9f}
+    footer{background:#1d2b23;color:#d9d4c9;text-align:center;padding:35px 20px;font:11px Arial,sans-serif;letter-spacing:1px}footer p{margin:5px}
+    .version{opacity:.55;font-size:10px;margin-top:15px}
+    @media(max-width:760px){header{padding:17px 5%}.brand{font-size:15px}nav{gap:12px;font-size:10px}nav a:nth-child(2),nav a:nth-child(3){display:none}.hero{min-height:620px;height:82vh}.facts{padding:18px 5px}.fact{min-width:40%;padding:12px 8px}.fact:nth-child(2){border:0}.feature{grid-template-columns:1fr}.feature-photo{min-height:260px}section{padding:70px 7%}.grid,.amenities .grid,.places{grid-template-columns:1fr}.tile{text-align:center}.feature-copy{text-align:center;padding:50px 9%}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <div class="brand">La Ferme des Roches<small>Anould · Vosges</small></div>
+    <nav><a href="#maison">La maison</a><a href="#confort">Le confort</a><a href="#region">Les Vosges</a><a href="#sejour">Séjourner</a></nav>
+  </header>
+  <main>
+    <section class="hero" aria-label="La Ferme des Roches, maison de charme dans les Vosges">
+      <div class="hero-inner">
+        <div class="eyebrow">Une parenthèse au cœur des Vosges</div>
+        <h1>La Ferme<br>des Roches</h1>
+        <p>Le charme d'une ancienne ferme, le confort d'une maison pensée pour se retrouver.</p>
+        <a class="btn" href="#maison">Découvrir la maison</a>
+      </div>
+    </section>
+    <div class="facts sans">
+      <div class="fact"><strong>9</strong><span>Personnes</span></div>
+      <div class="fact"><strong>160 m²</strong><span>De charme et d'espace</span></div>
+      <div class="fact"><strong>4</strong><span>Chambres</span></div>
+      <div class="fact"><strong>23 ares</strong><span>De terrain clos</span></div>
+    </div>
+    <section id="maison">
+      <div class="intro">
+        <div class="kicker">Bienvenue chez nous</div>
+        <h2>Une maison de caractère,<br>un séjour tout en douceur</h2>
+        <p>À Anould, au cœur des Vosges, La Ferme des Roches vous accueille dans une ancienne ferme rénovée où l'authenticité rencontre le confort. Un lieu chaleureux pour se retrouver en famille ou entre amis, prendre le temps et profiter de la nature environnante.</p>
+      </div>
+    </section>
+    <div class="feature">
+      <div class="feature-photo"><div class="photo-note">Photographie de la maison à intégrer</div></div>
+      <div class="feature-copy">
+        <div class="kicker">L'esprit de la ferme</div>
+        <h2>De l'espace pour se retrouver</h2>
+        <p>Avec ses 160 m², ses quatre chambres, ses deux salles d'eau et ses espaces de vie généreux, la maison offre à chacun son rythme, tout en privilégiant les moments partagés.</p>
+        <p>À l'extérieur, le terrain clos invite à profiter des beaux jours, à l'ombre de la terrasse ou autour d'une partie de pétanque.</p>
+      </div>
+    </div>
+    <section id="confort" class="amenities">
+      <div class="intro">
+        <div class="kicker">À votre disposition</div>
+        <h2>Le confort et les plaisirs simples</h2>
+        <p>Tout est pensé pour profiter pleinement du séjour, dedans comme dehors.</p>
+      </div>
+      <div class="grid">
+        <div class="tile"><div class="num">01</div><h3>Les moments en famille</h3><p>Baby-foot, jeux de société, bibliothèque et espaces pour petits et grands.</p></div>
+        <div class="tile"><div class="num">02</div><h3>Le jardin</h3><p>Terrain clos, terrasse ombragée, hamacs, chiliennes et salon de jardin.</p></div>
+        <div class="tile"><div class="num">03</div><h3>Les loisirs dehors</h3><p>Pétanque, ping-pong, fléchettes, balançoire, maisonnette et jeux de plein air.</p></div>
+        <div class="tile"><div class="num">04</div><h3>Les plaisirs gourmands</h3><p>Four à flammekueche et plancha pour partager de bons moments.</p></div>
+      </div>
+    </section>
+    <section id="region">
+      <div class="around">
+        <div class="kicker">Autour de la maison</div>
+        <h2>Les Vosges, grandeur nature</h2>
+        <p>Entre lacs, forêts, montagnes et villages de caractère, la région offre mille façons de s'évader.</p>
+        <div class="places">
+          <div class="place"><strong>Gérardmer</strong><span>À environ 20 minutes</span></div>
+          <div class="place"><strong>Lac de Longemer</strong><span>Nature et baignade</span></div>
+          <div class="place"><strong>La Bresse</strong><span>Montagne et activités</span></div>
+          <div class="place"><strong>Route des Crêtes</strong><span>Panoramas vosgiens</span></div>
+          <div class="place"><strong>Col de la Schlucht</strong><span>Balades et grands espaces</span></div>
+          <div class="place"><strong>Villages alsaciens</strong><span>À découvrir au fil des routes</span></div>
+        </div>
+      </div>
+    </section>
+    <section id="sejour" class="booking">
+      <div class="kicker">Préparer votre séjour</div>
+      <h2>Et si vous preniez le temps ?</h2>
+      <p>Pour découvrir les disponibilités et les conditions de séjour, consultez notre annonce Gîtes de France. Une demande directe pourra également être proposée sur ce site dans une prochaine étape.</p>
+      <a class="btn" href="https://www.gites-de-france.com/fr/grand-est/vosges/la-ferme-des-roches-h88g031153" target="_blank" rel="noopener">Voir l'annonce Gîtes de France</a>
+    </section>
+  </main>
+  <footer>
+    <p>LA FERME DES ROCHES · ANOULD · VOSGES</p>
+    <p>Une maison de charme pour se retrouver.</p>
+    <p class="version">Site en construction · Version 0.1</p>
+  </footer>
+</body>
+</html>
