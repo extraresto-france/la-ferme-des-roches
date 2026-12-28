@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://extraresto-france.github.io/la-ferme-des-roches/sitemap.xml
